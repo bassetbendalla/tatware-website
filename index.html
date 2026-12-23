@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-ar="شركة تطوير الوطنية للاتصالات والمعلوماتية" data-en="Tatware Alwatania for Communications and Information Technology">شركة تطوير الوطنية للاتصالات والمعلوماتية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#hero" class="brand">
+        <img src="logo.svg" alt="شعار شركة تطوير الوطنية للاتصالات والمعلوماتية" data-ar-alt="شعار شركة تطوير الوطنية للاتصالات والمعلوماتية" data-en-alt="Tatweer Al-Watania logo" class="brand-logo">
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" data-ar-aria="فتح القائمة" data-en-aria="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#hero" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#about" data-ar="من نحن" data-en="About Us">من نحن</a>
+        <a href="#vision" data-ar="الرؤية" data-en="Vision">الرؤية</a>
+        <a href="#mission" data-ar="الرسالة" data-en="Mission">الرسالة</a>
+        <a href="#strategy" data-ar="مجالات عملنا" data-en="Our Services">مجالات عملنا</a>
+        <a href="#contact" class="nav-cta" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+      </nav>
+      <div class="lang-switcher">
+        <button type="button" class="lang-btn active" id="btnAr" aria-label="العربية">العربية</button>
+        <span class="lang-sep">|</span>
+        <button type="button" class="lang-btn" id="btnEn" aria-label="English">English</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shape hero-shape-1"></div>
+    <div class="hero-bg-shape hero-shape-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow" data-ar="شركة تطوير الوطنية للاتصالات والمعلوماتية" data-en="Tatware Alwatania for Communications and Information Technology">شركة تطوير الوطنية للاتصالات والمعلوماتية</p>
+        <h1 data-ar="نبني التحول الرقمي<br><span class=&quot;accent-text&quot;>بثقة وشراكات عالمية</span>" data-en="Building Digital Transformation<br><span class=&quot;accent-text&quot;>with Trust and Global Partnerships</span>">نبني التحول الرقمي<br><span class="accent-text">بثقة وشراكات عالمية</span></h1>
+        <p class="hero-desc" data-ar="شركة رائدة تتبنى أحدث الحلول التقنية، وتقدم شراكات موثوقة تمكّن القطاعين العام والخاص في ليبيا من الوصول إلى مستوى عالٍ من التحول الرقمي وتحسين بيئات العمل والإنتاجية." data-en="A leading company adopting the latest technology solutions, providing trusted partnerships that enable both the public and private sectors in Libya to achieve advanced digital transformation and improve work environments and productivity.">شركة رائدة تتبنى أحدث الحلول التقنية، وتقدم شراكات موثوقة تمكّن القطاعين العام والخاص في ليبيا من الوصول إلى مستوى عالٍ من التحول الرقمي وتحسين بيئات العمل والإنتاجية.</p>
+        <div class="hero-actions">
+          <a href="#vision" class="btn btn-primary" data-ar="تعرف على رؤيتنا" data-en="Our Vision">تعرف على رؤيتنا</a>
+          <a href="#strategy" class="btn btn-outline" data-ar="مجالات عملنا" data-en="Our Services">مجالات عملنا</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num" data-ar="شريك موثوق" data-en="Trusted Partner">شريك موثوق</span>
+            <span class="stat-label" data-ar="للجهات الحكومية والمؤسسات" data-en="For government entities and organizations">للجهات الحكومية والمؤسسات</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-ar="حلول متكاملة" data-en="Integrated Solutions">حلول متكاملة</span>
+            <span class="stat-label" data-ar="سحابة وأمن وذكاء اصطناعي" data-en="Cloud, security, and AI">سحابة وأمن وذكاء اصطناعي</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-logo-card">
+          <img src="logo.svg" alt="شعار تطوير الوطنية" data-ar-alt="شعار تطوير الوطنية" data-en-alt="Tatweer Al-Watania logo" class="hero-logo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-label" data-ar="من نحن" data-en="About Us">من نحن</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title" data-ar="شريكك نحو مستقبل رقمي أكثر كفاءة" data-en="Your Partner for a More Efficient Digital Future">شريكك نحو مستقبل رقمي أكثر كفاءة</h2>
+          <p class="section-desc" data-ar="نحن في شركة تطوير الوطنية للاتصالات والمعلوماتية نعمل على تمكين المؤسسات من تبني التقنيات الحديثة، وتحويل الأعمال إلى منظومات متكاملة تعتمد على البيانات والحلول السحابية الآمنة، مع التركيز على احتياجات السوق المحلي وأفضل الممارسات العالمية." data-en="At Tatware Alwatania for Communications and Information Technology, we help organizations adopt modern technologies and transform operations into integrated, data-driven ecosystems built on secure cloud solutions—combining local market needs with global best practices.">نحن في شركة تطوير الوطنية للاتصالات والمعلوماتية نعمل على تمكين المؤسسات من تبني التقنيات الحديثة، وتحويل الأعمال إلى منظومات متكاملة تعتمد على البيانات والحلول السحابية الآمنة، مع التركيز على احتياجات السوق المحلي وأفضل الممارسات العالمية.</p>
+        </div>
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 data-ar="شراكات عالمية" data-en="Global Partnerships">شراكات عالمية</h3>
+            <p data-ar="نعمل مع شركاء عالميين متخصصين لنقدم أحدث التقنيات والحلول الموثوقة." data-en="We work with specialized global partners to deliver the latest technologies and trusted solutions.">نعمل مع شركاء عالميين متخصصين لنقدم أحدث التقنيات والحلول الموثوقة.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+            </div>
+            <h3 data-ar="حلول مؤسسية" data-en="Enterprise Solutions">حلول مؤسسية</h3>
+            <p data-ar="حلول مصممة للقطاع العام والخاص لدعم التحول الرقمي ورفع الإنتاجية." data-en="Solutions designed for the public and private sectors to enable digital transformation and boost productivity.">حلول مصممة للقطاع العام والخاص لدعم التحول الرقمي ورفع الإنتاجية.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 data-ar="أمان وموثوقية" data-en="Security & Reliability">أمان وموثوقية</h3>
+            <p data-ar="نركز على أمن المعلومات وسيادة البيانات مع تطبيق معايير الجودة والسلامة." data-en="We focus on information security and data sovereignty while applying high standards of quality and safety.">نركز على أمن المعلومات وسيادة البيانات مع تطبيق معايير الجودة والسلامة.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision -->
+  <section class="section vision-section" id="vision">
+    <div class="container">
+      <div class="vision-wrap">
+        <div class="vision-content">
+          <div class="section-label light-label" data-ar="رؤيتنا" data-en="Our Vision">رؤيتنا</div>
+          <h2 class="section-title light-title" data-ar="أن نكون الشريك الموثوق للتحول الرقمي في ليبيا والمنطقة" data-en="To be the trusted partner for digital transformation in Libya and the region">أن نكون الشريك الموثوق للتحول الرقمي في ليبيا والمنطقة</h2>
+          <ul class="vision-list">
+            <li>
+              <span class="vision-bullet"></span>
+              <p data-ar="شركة رائدة تتبنى أحدث الحلول التقنية، ولها شراكات تمكنها من الوصول لأحدث التقنيات والشركات العالمية." data-en="A leading company adopting the latest technology solutions, with partnerships that provide access to cutting-edge technologies and global companies.">شركة رائدة تتبنى أحدث الحلول التقنية، ولها شراكات تمكنها من الوصول لأحدث التقنيات والشركات العالمية.</p>
+            </li>
+            <li>
+              <span class="vision-bullet"></span>
+              <p data-ar="الشريك الموثوق لدى الجهات الحكومية والمؤسسات، القادر على رفع مستوى التحول الرقمي وتحسين الإنتاجية وبيئات العمل." data-en="A trusted partner for government entities and organizations, able to elevate digital transformation and improve productivity and work environments.">الشريك الموثوق لدى الجهات الحكومية والمؤسسات، القادر على رفع مستوى التحول الرقمي وتحسين الإنتاجية وبيئات العمل.</p>
+            </li>
+            <li>
+              <span class="vision-bullet"></span>
+              <p data-ar="عالمٌ تعمل فيه التقنية بسلاسة تامة، لتتفرغ المؤسسات لخدمة عملائها." data-en="A world where technology works seamlessly, allowing organizations to focus fully on serving their customers.">عالمٌ تعمل فيه التقنية بسلاسة تامة، لتتفرغ المؤسسات لخدمة عملائها.</p>
+            </li>
+            <li>
+              <span class="vision-bullet"></span>
+              <p data-ar="أن نكون الشريك الذي يحوّل كل مؤسسة في المنطقة إلى رائدة رقمية بالفطرة." data-en="To be the partner that turns every organization in the region into a naturally digital leader.">أن نكون الشريك الذي يحوّل كل مؤسسة في المنطقة إلى رائدة رقمية بالفطرة.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="vision-panel">
+          <div class="vision-quote-card">
+            <div class="quote-mark">“</div>
+            <p data-ar="نحو مستقبل رقمي تزدهر فيه المؤسسات بخدمات تقنية موثوقة وشراكات عالمية." data-en="Toward a digital future where organizations thrive with trusted technology services and global partnerships.">نحو مستقبل رقمي تزدهر فيه المؤسسات بخدمات تقنية موثوقة وشراكات عالمية.</p>
+            <div class="quote-mark close">”</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="section mission-section" id="mission">
+    <div class="container">
+      <div class="section-label" data-ar="رسالتنا" data-en="Our Mission">رسالتنا</div>
+      <h2 class="section-title center-title" data-ar="نقدّم حلولًا عملية تصنع أثراً قابلاً للقياس" data-en="We deliver practical solutions that create measurable impact">نقدّم حلولًا عملية تصنع أثراً قابلاً للقياس</h2>
+      <p class="section-desc center-desc" data-ar="نساعد المؤسسات على التحول الرقمي من خلال توحيد البيانات، وتسريع الخدمات، وبناء بنى تحتية آمنة وفعّالة." data-en="We help organizations transform digitally by unifying data, accelerating services, and building secure, efficient infrastructure.">نساعد المؤسسات على التحول الرقمي من خلال توحيد البيانات، وتسريع الخدمات، وبناء بنى تحتية آمنة وفعّالة.</p>
+      <div class="mission-grid">
+        <div class="mission-card">
+          <div class="mission-num">01</div>
+          <p data-ar="تحويل الأعمال المتفرقة إلى رؤى موثوقة عبر توحيد مصادر البيانات وبناء منصات متكاملة." data-en="Turn fragmented operations into trusted insights by unifying data sources and building integrated platforms.">تحويل الأعمال المتفرقة إلى رؤى موثوقة عبر توحيد مصادر البيانات وبناء منصات متكاملة.</p>
+        </div>
+        <div class="mission-card">
+          <div class="mission-num">02</div>
+          <p data-ar="مساعدة المؤسسات النامية على الانتقال إلى السحابة وإدارتها بكفاءة عبر بنية تحتية مؤتمتة وتحسين التكلفة ودعم متخصص." data-en="Help growing organizations migrate to and efficiently manage the cloud through automated infrastructure, cost optimization, and expert support.">مساعدة المؤسسات النامية على الانتقال إلى السحابة وإدارتها بكفاءة عبر بنية تحتية مؤتمتة وتحسين التكلفة ودعم متخصص.</p>
+        </div>
+        <div class="mission-card">
+          <div class="mission-num">03</div>
+          <p data-ar="التشارك مع المؤسسات لتصميم وتنفيذ تحول رقمي يحقق نتائج أعمال ملموسة بدمج الخبرة المحلية مع أفضل الممارسات." data-en="Partner with organizations to design and deliver digital transformation that achieves measurable business outcomes by combining local expertise with global best practices.">التشارك مع المؤسسات لتصميم وتنفيذ تحول رقمي يحقق نتائج أعمال ملموسة بدمج الخبرة المحلية مع أفضل الممارسات.</p>
+        </div>
+        <div class="mission-card">
+          <div class="mission-num">04</div>
+          <p data-ar="دعم الجهات الحكومية والمؤسسات في ليبيا لتحقيق أهدافها الرقمية عبر حلول سحابية وذكاء اصطناعي آمنة وتنمية الكفاءات المحلية." data-en="Support government entities and organizations in Libya to achieve their digital goals through secure cloud and AI solutions and by developing local capabilities.">دعم الجهات الحكومية والمؤسسات في ليبيا لتحقيق أهدافها الرقمية عبر حلول سحابية وذكاء اصطناعي آمنة وتنمية الكفاءات المحلية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategy / Services -->
+  <section class="section strategy-section" id="strategy">
+    <div class="container">
+      <div class="section-label" data-ar="مجالات عملنا" data-en="Our Services">مجالات عملنا</div>
+      <h2 class="section-title center-title" data-ar="حلول استراتيجية لقطاعات أساسية" data-en="Strategic Solutions for Key Sectors">حلول استراتيجية لقطاعات أساسية</h2>
+      <p class="section-desc center-desc" data-ar="نقدم خدماتنا عبر قطاعات متعددة بدعم من تقنيات حديثة وشراكات متخصصة." data-en="We serve multiple sectors with modern technologies and specialized partnerships.">نقدم خدماتنا عبر قطاعات متعددة بدعم من تقنيات حديثة وشراكات متخصصة.</p>
+
+      <div class="strategy-grid">
+        <div class="strategy-card">
+          <div class="strategy-head">
+            <div class="strategy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <h3 data-ar="الخدمات الحكومية الإلكترونية" data-en="E-Government Services">الخدمات الحكومية الإلكترونية</h3>
+          </div>
+          <ul class="strategy-list">
+            <li data-ar="حلول مبتكرة لتسهيل وتسريع الإجراءات الحكومية." data-en="Innovative solutions to simplify and accelerate government procedures.">حلول مبتكرة لتسهيل وتسريع الإجراءات الحكومية.</li>
+            <li data-ar="رفع كفاءة القطاع الحكومي عبر تقنيات وحلول زيادة الإنتاجية." data-en="Improving public sector efficiency through productivity-enhancing technologies and solutions.">رفع كفاءة القطاع الحكومي عبر تقنيات وحلول زيادة الإنتاجية.</li>
+            <li data-ar="مساعد ذكاء اصطناعي لإرشاد المواطنين ومتابعة الطلبات على مدار الساعة وربطها بالأنظمة الداخلية." data-en="AI assistants to guide citizens, track requests 24/7, and integrate with internal government systems.">مساعد ذكاء اصطناعي لإرشاد المواطنين ومتابعة الطلبات على مدار الساعة وربطها بالأنظمة الداخلية.</li>
+          </ul>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-head">
+            <div class="strategy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3 data-ar="التعليم" data-en="Education">التعليم</h3>
+          </div>
+          <ul class="strategy-list">
+            <li data-ar="تطوير البيئة التعليمية وأدوات التعلّم وتوفير أحدث التقنيات للوصول إلى المعرفة." data-en="Developing learning environments and tools, and providing modern technologies for access to knowledge.">تطوير البيئة التعليمية وأدوات التعلّم وتوفير أحدث التقنيات للوصول إلى المعرفة.</li>
+            <li data-ar="منصة معلومات وطنية موحدة للمؤسسات التعليمية تدعم القرار المبني على الأدلة مع الحفاظ على سيادة البيانات." data-en="A unified national information platform for education institutions that supports evidence-based decisions while preserving data sovereignty.">منصة معلومات وطنية موحدة للمؤسسات التعليمية تدعم القرار المبني على الأدلة مع الحفاظ على سيادة البيانات.</li>
+          </ul>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-head">
+            <div class="strategy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 data-ar="الصحة" data-en="Healthcare">الصحة</h3>
+          </div>
+          <ul class="strategy-list">
+            <li data-ar="تعزيز تقديم الخدمات الصحية باستخدام التقنيات الحديثة والأنظمة الصحية المتخصصة." data-en="Enhancing healthcare delivery through modern technologies and specialized health systems.">تعزيز تقديم الخدمات الصحية باستخدام التقنيات الحديثة والأنظمة الصحية المتخصصة.</li>
+            <li data-ar="منصة تكامل للسجلات الطبية والمختبرات وفق معايير HL7 FHIR لتمكين سجل صحي واحد متكامل للمريض." data-en="An integration platform for electronic health records and laboratories based on HL7 FHIR standards, enabling a unified patient health record.">منصة تكامل للسجلات الطبية والمختبرات وفق معايير HL7 FHIR لتمكين سجل صحي واحد متكامل للمريض.</li>
+          </ul>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-head">
+            <div class="strategy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg>
+            </div>
+            <h3 data-ar="المصارف والتأمينات" data-en="Banking & Insurance">المصارف والتأمينات</h3>
+          </div>
+          <ul class="strategy-list">
+            <li data-ar="حلول موثوقة وآمنة لمنع الاحتيال الرقمي وتحسين الأداء باستخدام الذكاء الاصطناعي بالشراكة مع خبراء عالميين في التقنيات المالية." data-en="Trusted, secure solutions to prevent digital fraud and improve performance using AI in partnership with global fintech experts.">حلول موثوقة وآمنة لمنع الاحتيال الرقمي وتحسين الأداء باستخدام الذكاء الاصطناعي بالشراكة مع خبراء عالميين في التقنيات المالية.</li>
+          </ul>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-head">
+            <div class="strategy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            </div>
+            <h3 data-ar="الحوسبة السحابية" data-en="Cloud Computing">الحوسبة السحابية</h3>
+          </div>
+          <ul class="strategy-list">
+            <li data-ar="خدمات ترحيل وإدارة سحابية تضمن بقاء البيانات داخل الدولة، ومتوافقة مع معايير الأمن والمعلومات، مع خبرة محلية ودعم كامل للغة العربية." data-en="Cloud migration and management services that keep data within the country, comply with security standards, and are delivered with local expertise and full Arabic support.">خدمات ترحيل وإدارة سحابية تضمن بقاء البيانات داخل الدولة، ومتوافقة مع معايير الأمن والمعلومات، مع خبرة محلية ودعم كامل للغة العربية.</li>
+          </ul>
+          <div class="strategy-tagline" data-ar="ابتكار سحابي… بسيادة وطنية" data-en="Cloud innovation… with national sovereignty">ابتكار سحابي… بسيادة وطنية</div>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-head">
+            <div class="strategy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3 data-ar="الأمن السيبراني" data-en="Cybersecurity">الأمن السيبراني</h3>
+          </div>
+          <ul class="strategy-list">
+            <li data-ar="حماية مؤسسية متقدمة للأنظمة والبيانات مع ممارسات حديثة لإدارة المخاطر والاستجابة للحوادث." data-en="Advanced enterprise protection for systems and data with modern risk management and incident response practices.">حماية مؤسسية متقدمة للأنظمة والبيانات مع ممارسات حديثة لإدارة المخاطر والاستجابة للحوادث.</li>
+          </ul>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-head">
+            <div class="strategy-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+            </div>
+            <h3 data-ar="تقنيات الذكاء الاصطناعي" data-en="Artificial Intelligence">تقنيات الذكاء الاصطناعي</h3>
+          </div>
+          <ul class="strategy-list">
+            <li data-ar="أتمتة ذكية وتحليلات متقدمة تدعم اتخاذ القرار وتحسن تجربة المستخدم وكفاءة العمليات." data-en="Intelligent automation and advanced analytics that support decision-making, improve user experience, and increase operational efficiency.">أتمتة ذكية وتحليلات متقدمة تدعم اتخاذ القرار وتحسن تجربة المستخدم وكفاءة العمليات.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <div class="section-label" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</div>
+          <h2 class="section-title" data-ar="لنبدأ رحلة التحول الرقمي معًا" data-en="Let's Start Your Digital Transformation Journey">لنبدأ رحلة التحول الرقمي معًا</h2>
+          <p class="section-desc" data-ar="يسعدنا التواصل مع الجهات الحكومية والمؤسسات الخاصة لمناقشة احتياجاتكم وبناء حلول تقنية تناسب أهدافكم." data-en="We are ready to work with government entities and private organizations to discuss your needs and build technology solutions aligned with your goals.">يسعدنا التواصل مع الجهات الحكومية والمؤسسات الخاصة لمناقشة احتياجاتكم وبناء حلول تقنية تناسب أهدافكم.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-item-label" data-ar="اسم الشركة" data-en="Company Name">اسم الشركة</span>
+              <span class="contact-item-value" data-ar="شركة تطوير الوطنية للاتصالات والمعلوماتية" data-en="Tatware Alwatania for Communications and Information Technology">شركة تطوير الوطنية للاتصالات والمعلوماتية</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item-label" data-ar="المجالات" data-en="Focus Areas">المجالات</span>
+              <span class="contact-item-value" data-ar="الحكومة الرقمية، التعليم، الصحة، المصارف، السحابة، الأمن السيبراني، الذكاء الاصطناعي" data-en="Digital government, education, healthcare, banking, cloud, cybersecurity, AI">الحكومة الرقمية، التعليم، الصحة، المصارف، السحابة، الأمن السيبراني، الذكاء الاصطناعي</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-card">
+          <form class="contact-form" action="#" method="post" onsubmit="return handleFormSubmit(event);">
+            <div class="form-group">
+              <label for="name" data-ar="الاسم" data-en="Name">الاسم</label>
+              <input type="text" id="name" name="name" placeholder="اكتب اسمك" data-ar-placeholder="اكتب اسمك" data-en-placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" placeholder="example@company.com" data-ar-placeholder="example@company.com" data-en-placeholder="example@company.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone" data-ar="رقم الهاتف" data-en="Phone Number">رقم الهاتف</label>
+              <input type="tel" id="phone" name="phone" placeholder="09xxxxxxxx" data-ar-placeholder="09xxxxxxxx" data-en-placeholder="+2189xxxxxxxx">
+            </div>
+            <div class="form-group">
+              <label for="message" data-ar="رسالتك" data-en="Your Message">رسالتك</label>
+              <textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل طلبك أو استفسارك" data-ar-placeholder="اكتب تفاصيل طلبك أو استفسارك" data-en-placeholder="Write your request or inquiry details"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.svg" alt="شعار تطوير الوطنية" data-ar-alt="شعار تطوير الوطنية" data-en-alt="Tatweer Al-Watania logo" class="footer-logo">
+          <p data-ar="شركة تطوير الوطنية للاتصالات والمعلوماتية — شريككم نحو تحول رقمي موثوق وحلول تقنية مستدامة." data-en="Tatware Alwatania for Communications and Information Technology — your partner for trusted digital transformation and sustainable technology solutions.">شركة تطوير الوطنية للاتصالات والمعلوماتية — شريككم نحو تحول رقمي موثوق وحلول تقنية مستدامة.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+          <ul>
+            <li><a href="#hero" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+            <li><a href="#about" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+            <li><a href="#vision" data-ar="الرؤية" data-en="Vision">الرؤية</a></li>
+            <li><a href="#mission" data-ar="الرسالة" data-en="Mission">الرسالة</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-ar="مجالاتنا" data-en="Our Services">مجالاتنا</h4>
+          <ul>
+            <li><a href="#strategy" data-ar="الخدمات الحكومية" data-en="E-Government">الخدمات الحكومية</a></li>
+            <li><a href="#strategy" data-ar="الحوسبة السحابية" data-en="Cloud Computing">الحوسبة السحابية</a></li>
+            <li><a href="#strategy" data-ar="الأمن السيبراني" data-en="Cybersecurity">الأمن السيبراني</a></li>
+            <li><a href="#strategy" data-ar="الذكاء الاصطناعي" data-en="Artificial Intelligence">الذكاء الاصطناعي</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-ar="© 2026 شركة تطوير الوطنية للاتصالات والمعلوماتية. جميع الحقوق محفوظة." data-en="© 2026 Tatware Alwatania for Communications and Information Technology. All rights reserved.">© 2026 شركة تطوير الوطنية للاتصالات والمعلوماتية. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Language switching
+    const btnAr = document.getElementById('btnAr');
+    const btnEn = document.getElementById('btnEn');
+
+    function setLanguage(lang) {
+      const isAr = lang === 'ar';
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+
+      // Update all elements with data-ar/data-en
+      document.querySelectorAll('[data-ar][data-en]').forEach(el => {
+        const text = isAr ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+        // Allow HTML inside (e.g., <br>, <span>)
+        el.innerHTML = text;
+      });
+
+      // Update placeholders
+      document.querySelectorAll('[data-ar-placeholder][data-en-placeholder]').forEach(el => {
+        el.placeholder = isAr ? el.getAttribute('data-ar-placeholder') : el.getAttribute('data-en-placeholder');
+      });
+
+      // Update alt texts
+      document.querySelectorAll('[data-ar-alt][data-en-alt]').forEach(el => {
+        el.alt = isAr ? el.getAttribute('data-ar-alt') : el.getAttribute('data-en-alt');
+      });
+
+      // Update aria-labels
+      document.querySelectorAll('[data-ar-aria][data-en-aria]').forEach(el => {
+        el.setAttribute('aria-label', isAr ? el.getAttribute('data-ar-aria') : el.getAttribute('data-en-aria'));
+      });
+
+      // Update toggle buttons
+      btnAr.classList.toggle('active', isAr);
+      btnEn.classList.toggle('active', !isAr);
+
+      // Persist
+      try { localStorage.setItem('site-lang', lang); } catch (e) {}
+    }
+
+    if (btnAr && btnEn) {
+      btnAr.addEventListener('click', () => setLanguage('ar'));
+      btnEn.addEventListener('click', () => setLanguage('en'));
+    }
+
+    // Restore saved language
+    (function initLang() {
+      let saved = 'ar';
+      try { saved = localStorage.getItem('site-lang') || 'ar'; } catch (e) {}
+      if (saved === 'en') setLanguage('en');
+    })();
+
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const mainNav = document.getElementById('mainNav');
+    if (navToggle && mainNav) {
+      navToggle.addEventListener('click', () => {
+        mainNav.classList.toggle('open');
+        navToggle.classList.toggle('active');
+      });
+      mainNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mainNav.classList.remove('open');
+          navToggle.classList.remove('active');
+        });
+      });
+    }
+
+    // Simple form handler (demo)
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const isAr = document.documentElement.lang === 'ar';
+      alert(isAr ? 'شكرًا لتواصلكم معنا. سنقوم بالرد في أقرب وقت ممكن.' : 'Thank you for contacting us. We will get back to you soon.');
+      e.target.reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
