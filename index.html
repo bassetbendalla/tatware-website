@@ -287,7 +287,7 @@
           </div>
         </div>
         <div class="contact-form-card">
-          <form class="contact-form" id="contactForm" action="https://formsubmit.co/ajax/info@tatware.com" method="POST">
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/ajax/basset@tatware.com" method="POST">
             <input type="hidden" name="_subject" value="رسالة جديدة من موقع Tatware">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_captcha" value="false">
@@ -416,7 +416,7 @@
       });
     }
 
-    // Contact form submission (FormSubmit AJAX -> info@tatware.com)
+    // Contact form submission (FormSubmit AJAX -> basset@tatware.com)
     const contactForm = document.getElementById('contactForm');
     const formStatus = document.getElementById('formStatus');
     const submitBtn = document.getElementById('submitBtn');
@@ -448,8 +448,8 @@
             const needsActivation = data && typeof data.message === 'string' && /activat/i.test(data.message);
             if (needsActivation) {
               formStatus.textContent = isAr
-                ? 'تم استلام الطلب. مطلوب تفعيل الخدمة لمرة واحدة: افتح بريد info@tatware.com واضغط رابط التفعيل من FormSubmit ثم أعد الإرسال.'
-                : 'Request received. One-time activation is required: open info@tatware.com and click the FormSubmit activation link, then submit again.';
+                ? 'تم استلام الطلب. مطلوب تفعيل الخدمة لمرة واحدة: افتح بريد basset@tatware.com واضغط رابط التفعيل من FormSubmit ثم أعد الإرسال.'
+                : 'Request received. One-time activation is required: open basset@tatware.com and click the FormSubmit activation link, then submit again.';
               formStatus.className = 'form-status pending';
             } else {
               formStatus.textContent = isAr ? 'تم إرسال رسالتك بنجاح. سنعاود التواصل معك قريبًا.' : 'Your message was sent successfully. We will contact you soon.';
@@ -459,19 +459,19 @@
           } else {
             const msg = (data && (data.message || data.error)) ? ` (${data.message || data.error})` : '';
             formStatus.textContent = (isAr
-              ? 'تعذر إرسال الرسالة الآن. يرجى المحاولة لاحقًا أو مراسلتنا مباشرة على info@tatware.com.'
-              : 'Could not send the message right now. Please try again later or email us at info@tatware.com.') + msg;
+              ? 'تعذر إرسال الرسالة الآن. يرجى المحاولة لاحقًا أو مراسلتنا مباشرة على basset@tatware.com.'
+              : 'Could not send the message right now. Please try again later or email us at basset@tatware.com.') + msg;
             formStatus.className = 'form-status error';
           }
         } catch (err) {
           if (err && err.name === 'AbortError') {
             formStatus.textContent = isAr
-              ? 'انتهت مهلة الإرسال. تأكد من الاتصال بالإنترنت وحاول مرة أخرى، أو راسلنا على info@tatware.com.'
-              : 'The request timed out. Check your connection and try again, or email us at info@tatware.com.';
+              ? 'انتهت مهلة الإرسال. تأكد من الاتصال بالإنترنت وحاول مرة أخرى، أو راسلنا على basset@tatware.com.'
+              : 'The request timed out. Check your connection and try again, or email us at basset@tatware.com.';
           } else {
             formStatus.textContent = isAr
-              ? 'حدث خطأ في الاتصال. تحقق من الإنترنت وحاول مرة أخرى، أو راسلنا على info@tatware.com.'
-              : 'A connection error occurred. Please check your internet and try again, or email us at info@tatware.com.';
+              ? 'حدث خطأ في الاتصال. تحقق من الإنترنت وحاول مرة أخرى، أو راسلنا على basset@tatware.com.'
+              : 'A connection error occurred. Please check your internet and try again, or email us at basset@tatware.com.';
           }
           formStatus.className = 'form-status error';
         } finally {
