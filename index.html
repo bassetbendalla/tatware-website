@@ -425,30 +425,60 @@
       contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         const isAr = document.documentElement.lang === 'ar';
+        const originalBtnText = isAr ? (submitBtn.getAttribute('data-ar') || 'إرسال الرسالة') : (submitBtn.getAttribute('data-en') || 'Send Message');
         formStatus.textContent = isAr ? 'جارٍ إرسال الرسالة...' : 'Sending message...';
         formStatus.className = 'form-status pending';
         submitBtn.disabled = true;
+        submitBtn.textContent = isAr ? 'جارٍ الإرسال...' : 'Sending...';
+
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 15000);
 
         try {
           const res = await fetch(contactForm.action, {
             method: 'POST',
             body: new FormData(contactForm),
-            headers: { 'Accept': 'application/json' }
+            headers: { 'Accept': 'application/json' },
+            signal: controller.signal
           });
 
+          const data = await res.json().catch(() => ({}));
+
           if (res.ok) {
-            formStatus.textContent = isAr ? 'تم إرسال رسالتك بنجاح. سنعاود التواصل معك قريبًا.' : 'Your message was sent successfully. We will contact you soon.';
-            formStatus.className = 'form-status success';
-            contactForm.reset();
+            const needsActivation = data && typeof data.message === 'string' && /activat/i.test(data.message);
+            if (needsActivation) {
+              formStatus.textContent = isAr
+                ? 'تم استلام الطلب. مطلوب تفعيل الخدمة لمرة واحدة: افتح بريد info@tatware.com واضغط رابط التفعيل من FormSubmit ثم أعد الإرسال.'
+                : 'Request received. One-time activation is required: open info@tatware.com and click the FormSubmit activation link, then submit again.';
+              formStatus.className = 'form-status pending';
+            } else {
+              formStatus.textContent = isAr ? 'تم إرسال رسالتك بنجاح. سنعاود التواصل معك قريبًا.' : 'Your message was sent successfully. We will contact you soon.';
+              formStatus.className = 'form-status success';
+              contactForm.reset();
+            }
           } else {
-            formStatus.textContent = isAr ? 'تعذر إرسال الرسالة الآن. يرجى المحاولة لاحقًا أو مراسلتنا مباشرة على info@tatware.com.' : 'Could not send the message right now. Please try again later or email us at info@tatware.com.';
+            const msg = (data && (data.message || data.error)) ? ` (${data.message || data.error})` : '';
+            formStatus.textContent = (isAr
+              ? 'تعذر إرسال الرسالة الآن. يرجى المحاولة لاحقًا أو مراسلتنا مباشرة على info@tatware.com.'
+              : 'Could not send the message right now. Please try again later or email us at info@tatware.com.') + msg;
             formStatus.className = 'form-status error';
           }
         } catch (err) {
-          formStatus.textContent = isAr ? 'حدث خطأ في الاتصال. تحقق من الإنترنت وحاول مرة أخرى.' : 'A connection error occurred. Please check your internet and try again.';
+          if (err && err.name === 'AbortError') {
+            formStatus.textContent = isAr
+              ? 'انتهت مهلة الإرسال. تأكد من الاتصال بالإنترنت وحاول مرة أخرى، أو راسلنا على info@tatware.com.'
+              : 'The request timed out. Check your connection and try again, or email us at info@tatware.com.';
+          } else {
+            formStatus.textContent = isAr
+              ? 'حدث خطأ في الاتصال. تحقق من الإنترنت وحاول مرة أخرى، أو راسلنا على info@tatware.com.'
+              : 'A connection error occurred. Please check your internet and try again, or email us at info@tatware.com.';
+          }
           formStatus.className = 'form-status error';
         } finally {
+          clearTimeout(timeoutId);
           submitBtn.disabled = false;
+          const isArNow = document.documentElement.lang === 'ar';
+          submitBtn.textContent = isArNow ? (submitBtn.getAttribute('data-ar') || originalBtnText) : (submitBtn.getAttribute('data-en') || originalBtnText);
         }
       });
     }
