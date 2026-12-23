@@ -287,7 +287,10 @@
           </div>
         </div>
         <div class="contact-form-card">
-          <form class="contact-form" action="#" method="post" onsubmit="return handleFormSubmit(event);">
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/ajax/info@tatware.com" method="POST">
+            <input type="hidden" name="_subject" value="رسالة جديدة من موقع Tatware">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
             <div class="form-group">
               <label for="name" data-ar="الاسم" data-en="Name">الاسم</label>
               <input type="text" id="name" name="name" placeholder="اكتب اسمك" data-ar-placeholder="اكتب اسمك" data-en-placeholder="Enter your name" required>
@@ -302,9 +305,10 @@
             </div>
             <div class="form-group">
               <label for="message" data-ar="رسالتك" data-en="Your Message">رسالتك</label>
-              <textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل طلبك أو استفسارك" data-ar-placeholder="اكتب تفاصيل طلبك أو استفسارك" data-en-placeholder="Write your request or inquiry details"></textarea>
+              <textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل طلبك أو استفسارك" data-ar-placeholder="اكتب تفاصيل طلبك أو استفسارك" data-en-placeholder="Write your request or inquiry details" required></textarea>
             </div>
-            <button type="submit" class="btn btn-primary btn-full" data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</button>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn" data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</button>
+            <p class="form-status" id="formStatus" aria-live="polite"></p>
           </form>
         </div>
       </div>
@@ -412,13 +416,41 @@
       });
     }
 
-    // Simple form handler (demo)
-    function handleFormSubmit(e) {
-      e.preventDefault();
-      const isAr = document.documentElement.lang === 'ar';
-      alert(isAr ? 'شكرًا لتواصلكم معنا. سنقوم بالرد في أقرب وقت ممكن.' : 'Thank you for contacting us. We will get back to you soon.');
-      e.target.reset();
-      return false;
+    // Contact form submission (FormSubmit AJAX -> info@tatware.com)
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const isAr = document.documentElement.lang === 'ar';
+        formStatus.textContent = isAr ? 'جارٍ إرسال الرسالة...' : 'Sending message...';
+        formStatus.className = 'form-status pending';
+        submitBtn.disabled = true;
+
+        try {
+          const res = await fetch(contactForm.action, {
+            method: 'POST',
+            body: new FormData(contactForm),
+            headers: { 'Accept': 'application/json' }
+          });
+
+          if (res.ok) {
+            formStatus.textContent = isAr ? 'تم إرسال رسالتك بنجاح. سنعاود التواصل معك قريبًا.' : 'Your message was sent successfully. We will contact you soon.';
+            formStatus.className = 'form-status success';
+            contactForm.reset();
+          } else {
+            formStatus.textContent = isAr ? 'تعذر إرسال الرسالة الآن. يرجى المحاولة لاحقًا أو مراسلتنا مباشرة على info@tatware.com.' : 'Could not send the message right now. Please try again later or email us at info@tatware.com.';
+            formStatus.className = 'form-status error';
+          }
+        } catch (err) {
+          formStatus.textContent = isAr ? 'حدث خطأ في الاتصال. تحقق من الإنترنت وحاول مرة أخرى.' : 'A connection error occurred. Please check your internet and try again.';
+          formStatus.className = 'form-status error';
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
     }
   </script>
 </body>

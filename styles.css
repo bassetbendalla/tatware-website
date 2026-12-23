@@ -1017,3 +1017,20 @@ ul {
     margin-top: 6px;
   }
 }
+
+/* Form status */
+.form-status {
+  margin-top: 14px;
+  min-height: 1.2em;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.form-status.pending { color: var(--color-text-light); }
+.form-status.success { color: #1f7a45; font-weight: 600; }
+.form-status.error { color: #b42318; font-weight: 600; }
+
+.btn[disabled] {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
